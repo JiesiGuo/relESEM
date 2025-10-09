@@ -1,0 +1,34 @@
+Package: relESEM
+Type: Package
+Title: Reliability and Replicability Indices for CFA and ESEM Models
+Version: 1.0.0
+Date: 2025-01-09
+Authors@R: person("Your", "Name", email = "your.email@example.com", 
+                  role = c("aut", "cre"))
+Description: Calculate comprehensive reliability and replicability indices for 
+    Confirmatory Factor Analysis (CFA) and Exploratory Structural Equation 
+    Modeling (ESEM) with target rotation. The package provides functions to 
+    compute Cronbach's Alpha, McDonald's Omega, Factor Determinacy, and 
+    Hancock's H indices, along with model fit statistics. Supports both 
+    traditional CFA models and ESEM models with target rotation, allowing 
+    for cross-loadings and more flexible factor structures.
+License: GPL (>= 3)
+Encoding: UTF-8
+LazyData: true
+Depends: 
+    R (>= 3.5.0)
+Imports:
+    lavaan (>= 0.6-5),
+    stats,
+    utils
+Suggests:
+    MASS,
+    testthat (>= 3.0.0),
+    knitr,
+    rmarkdown,
+    tidyverse,
+    ggplot2
+RoxygenNote: 7.3.2
+VignetteBuilder: knitr
+URL: https://github.com/yourusername/relESEM
+BugReports: https://github.com/yourusername/relESEM/issues
