@@ -29,7 +29,7 @@ To install relESEM, run the following code:
 ```r
 # Install from GitHub
 # install.packages("remotes")
-remotes::install_github("jiesiguo/relESEM")
+remotes::install_github("JiesiGuo/relESEM")
 
 # Or install from local source
 install.packages("path/to/relESEM", repos = NULL, type = "source")
