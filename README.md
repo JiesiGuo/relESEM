@@ -10,7 +10,7 @@ The `relESEM` package provides comprehensive tools for calculating reliability a
 The package calculates multiple reliability and replicability indices:
 
 - **Cronbach's Alpha (α)**: Classical internal consistency measure
-- **McDonald's Omega (ω)**: Model-based composite reliability 
+- **McDonald's Omega (ω)**: Model-based composite reliability
 - **Factor Determinacy (FD)**: Correlation between estimated and true factor scores
 - **Hancock's H**: Construct reliability/replicability measure
 - **Model Fit Indices**: CFI, TLI, RMSEA, SRMR
@@ -74,8 +74,8 @@ print(cfa_results)
 === CFA MODEL RESULTS ===
 
 $fit_indices
-  cfi   tli rmsea  srmr 
-0.931 0.896 0.092 0.065 
+  cfi   tli rmsea  srmr
+0.931 0.896 0.092 0.065
 
 $reliability
    Factor Alpha Omega_CFA FD_CFA H_CFA
@@ -85,8 +85,8 @@ $reliability
 
 $factor_correlations
         Visual Textul Speed
-Visual   1.000             
-Textual  0.459  1.000      
+Visual   1.000
+Textual  0.459  1.000
 Speed    0.471  0.283 1.000
 
 $loadings
@@ -111,7 +111,7 @@ lavaan 0.6-20 ended normally after 20 iterations
   Number of observations                           301
 
 Model Test User Model:
-                                                      
+
   Test statistic                                85.306
   Degrees of freedom                                24
   P-value (Chi-square)                           0.000
@@ -147,8 +147,8 @@ print(esem_results)
 === ESEM MODEL RESULTS ===
 
 $fit_indices
-  cfi   tli rmsea  srmr 
-0.988 0.963 0.055 0.017 
+  cfi   tli rmsea  srmr
+0.988 0.963 0.055 0.017
 
 $reliability
    Factor Alpha Omega_Target FD_ESEM H_ESEM
@@ -161,8 +161,8 @@ $omega_esem2 # composite reliability for ESEM (Hu et al., 2022)
 
 $factor_correlations
         Visual Textul Speed
-Visual   1.000             
-Textual  0.340  1.000      
+Visual   1.000
+Textual  0.340  1.000
 Speed    0.314  0.260 1.000
 
 $loadings
@@ -205,7 +205,7 @@ lavaan 0.6-20 ended normally after 2 iterations
   Number of observations                           301
 
 Model Test User Model:
-                                                      
+
   Test statistic                                22.897
   Degrees of freedom                                12
   P-value (Chi-square)                           0.029
@@ -297,7 +297,7 @@ print(esem_with_nontargets)
 The package includes functions to check if your factors meet conventional reliability thresholds:
 
 ```r
-check_reliability(cfa_results, 
+check_reliability(cfa_results,
                  alpha_threshold = 0.70,
                  omega_threshold = 0.70,
                  fd_threshold = 0.80,
@@ -325,7 +325,7 @@ Export results to CSV format for further analysis or reporting:
 
 ```r
 # Export to CSV files
-export_results(cfa_results, 
+export_results(cfa_results,
               filename = "my_cfa_results.csv",
               include_loadings = TRUE)
 
@@ -458,7 +458,7 @@ If you use this package in your research, please cite it as:
   author = {Jiesi Guo, Herbert W. Marsh},
   year = {2025},
   note = {R package version 1.0.0},
-  url = {https://github.com/yourusername/relESEM}
+  url = {https://github.com/JiesiGuo/relESEM}
 }
 ```
 
@@ -472,7 +472,7 @@ Key references for the methods implemented:
 
 - Hancock, G. R., & Mueller, R. O. (2001). Rethinking construct reliability within latent variable systems. In R. Cudeck, S. du Toit, & D. Sörbom (Eds.), *Structural equation modeling: Present and future* (pp. 195-216).
 
-- Fu, Y., Wen, Z., & Wang, Y. (2022). A comparison of reliability estimation based on confirmatory factor analysis and exploratory structural equation models. *Educational and Psychological Measurement*, 82(2), 205-224. https://doi.org/10.1177/00131644211008953 
+- Fu, Y., Wen, Z., & Wang, Y. (2022). A comparison of reliability estimation based on confirmatory factor analysis and exploratory structural equation models. *Educational and Psychological Measurement*, 82(2), 205-224. https://doi.org/10.1177/00131644211008953
 
 - Marsh, H. W., Morin, A. J., Parker, P. D., & Kaur, G. (2014). Exploratory structural equation modeling: An integration of the best features of exploratory and confirmatory factor analysis. *Annual Review of Clinical Psychology*, 10, 85-110.
 
