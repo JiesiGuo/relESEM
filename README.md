@@ -261,6 +261,8 @@ The step-by-step walk-through of the empirical example is in the vignette:
 vignette("empirical-illustration", package = "relESEM")
 ```
 
+Small differences from the published values (about .001) are due to rounding.
+
 ## Notes on target rotation
 
 `esem_reliability()` uses a partially specified target: loadings on

@@ -21,6 +21,10 @@ the three standardized designated indicators.
 
 The package vignette walks through the same analysis step by step.
 }
+\details{
+Small differences from the published values (about .001) are due to
+rounding.
+}
 \examples{
 ill <- empirical_illustration()
 ill$comparison

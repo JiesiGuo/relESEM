@@ -525,6 +525,10 @@ omega_collapse <- function() {
 #'
 #' The package vignette walks through the same analysis step by step.
 #'
+#' @details
+#' Small differences from the published values (about .001) are due to
+#' rounding.
+#'
 #' @return A list with the elements `cfa` (from [cfa_reliability()]), `esem`
 #'   (from [esem_reliability()]), and `comparison` (from [compare_models()];
 #'   Table 4).

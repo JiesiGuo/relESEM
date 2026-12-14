@@ -125,6 +125,8 @@ knitr::kable(
 )
 ```
 
+Small differences from the published values (about .001) are due to rounding.
+
 ## Step 5. Read the results
 
 **Fit.** ESEM fits clearly better (CFI .988 vs. .931; RMSEA .055 vs. .092;
