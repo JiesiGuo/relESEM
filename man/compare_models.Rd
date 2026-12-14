@@ -2,27 +2,67 @@
 % Please edit documentation in R/compare_models.R
 \name{compare_models}
 \alias{compare_models}
-\title{Compare CFA and ESEM Results}
+\title{Compare CFA and ESEM results for the same scores}
 \usage{
 compare_models(cfa_results, esem_results)
 }
 \arguments{
-\item{cfa_results}{Results from cfa_reliability function}
+\item{cfa_results}{Results from \code{\link[=cfa_reliability]{cfa_reliability()}}.}
 
-\item{esem_results}{Results from esem_reliability function}
+\item{esem_results}{Results from \code{\link[=esem_reliability]{esem_reliability()}}.}
 }
 \value{
-A list containing:
-  \item{fit}{Data frame comparing fit indices between models}
-  \item{reliability}{Data frame comparing reliability indices between models}
+An object of class \code{model_comparison}: a list with
+\item{fit}{Data frame comparing CFI, TLI, RMSEA, and SRMR.}
+\item{reliability}{Data frame with one row per score and the columns
+\code{Factor}, \code{alpha}, \code{omega_CFA}, \code{rho_CF}, \code{D_F}, \code{R_SF2}, \code{T_F}, \code{FD},
+and \code{FD2} (unrounded). \code{omega_CFA} comes from the CFA; the remaining
+model-based columns come from the ESEM.}
 }
 \description{
-This function compares the results from CFA and ESEM models,
-providing a side-by-side comparison of fit indices and reliability measures.
+Puts the results of \code{\link[=cfa_reliability]{cfa_reliability()}} and \code{\link[=esem_reliability]{esem_reliability()}} side by
+side in the layout of Table 4 of Marsh, Guo, and Olvera Astivia (2026):
+model fit for both models (Panel A), and for each score alpha, CFA omega,
+and the ESEM-based quantities \code{rho_CF}, \code{D_F}, \code{R_SF2}, \code{T_F}, \code{FD}, and
+\code{FD2} (Panel B).
+}
+\details{
+How to read the comparison:
+\itemize{
+\item \code{omega_CFA} and \code{rho_CF} are two estimates of the \emph{same} estimand, the
+common-factor reliability of the same fixed score, under a restrictive
+and a less restrictive measurement model. A difference between them is a
+revised estimate, not a change in the score.
+\item \code{rho_CF} versus \code{D_F} or \code{R_SF2} is a comparison of \emph{different}
+estimands. A smaller \code{D_F} is not evidence that reliability has fallen.
+\item \code{R_SF2} cannot exceed \code{FD2}: the designated-item sum cannot recover the
+factor better than the regression factor score based on all items.
+}
+
+Better fit of the ESEM model does not by itself make its factor
+orientation uniquely correct. The function reports the fit indices and
+their differences but does not label differences as meaningful or not;
+the paper proposes no cut-offs.
+
+Both models must have been fitted to the same items with the same scoring
+rules and the same metric.
 }
 \examples{
-# cfa_results <- cfa_reliability(data, factors)
-# esem_results <- esem_reliability(data, factors)
-# comparison <- compare_models(cfa_results, esem_results)
+library(lavaan)
+HS <- HolzingerSwineford1939[, paste0("x", 1:9)]
+factors <- list(
+  Visual  = c("x1", "x2", "x3"),
+  Textual = c("x4", "x5", "x6"),
+  Speed   = c("x7", "x8", "x9")
+)
+cfa_results <- cfa_reliability(HS, factors)
+esem_results <- esem_reliability(HS, factors)
+compare_models(cfa_results, esem_results)
 
+}
+\references{
+Marsh, H. W., Guo, J., & Olvera Astivia, O. L. (2026). \emph{Resolving the
+reliability paradox: Separating score reliability, construct
+representation, and factor recoverability}. Manuscript submitted for
+publication.
 }

@@ -2,20 +2,45 @@
 % Please edit documentation in R/export_results.R
 \name{export_results}
 \alias{export_results}
-\title{Export Results to Excel-Ready Format}
+\title{Export results as data frames or CSV files}
 \usage{
-export_results(results, filename = NULL, include_loadings = TRUE)
+export_results(results, filename = NULL, include_loadings = TRUE, digits = 3)
 }
 \arguments{
-\item{results}{Results object from cfa_reliability or esem_reliability}
+\item{results}{Results object from \code{\link[=cfa_reliability]{cfa_reliability()}} or
+\code{\link[=esem_reliability]{esem_reliability()}}.}
 
-\item{filename}{Optional filename to save CSV file}
+\item{filename}{Optional file name. If given, the files
+\verb{<name>_fit.csv}, \verb{<name>_reliability.csv}, \verb{<name>_correlations.csv},
+and (if requested) \verb{<name>_loadings.csv} are written.}
 
-\item{include_loadings}{Logical, whether to include loadings matrix}
+\item{include_loadings}{Logical. Include the loading matrix with a
+\code{Uniqueness} column?}
+
+\item{digits}{Number of decimal places.}
 }
 \value{
-A list of data frames suitable for export
+Invisibly, a list of the exported data frames/matrices.
 }
 \description{
-Export CFA or ESEM results to a format suitable for Excel
+Collects the fit indices, the score-level quantities, the factor
+correlations, and (optionally) the loadings and uniquenesses of a
+\code{\link[=cfa_reliability]{cfa_reliability()}} or \code{\link[=esem_reliability]{esem_reliability()}} result, and optionally writes
+each of them to a CSV file.
+}
+\examples{
+library(lavaan)
+HS <- HolzingerSwineford1939[, paste0("x", 1:9)]
+factors <- list(
+  Visual  = c("x1", "x2", "x3"),
+  Textual = c("x4", "x5", "x6"),
+  Speed   = c("x7", "x8", "x9")
+)
+esem_results <- esem_reliability(HS, factors)
+out <- export_results(esem_results)
+out$loadings
+
+# Write CSV files to a temporary directory
+export_results(esem_results, filename = file.path(tempdir(), "esem.csv"))
+
 }

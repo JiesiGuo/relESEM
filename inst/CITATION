@@ -1,0 +1,43 @@
+bibentry(
+  bibtype = "Unpublished",
+  key = "MarshGuoOlveraAstivia2026",
+  title = paste("Resolving the reliability paradox: Separating score",
+                "reliability, construct representation, and factor",
+                "recoverability"),
+  author = c(
+    person("Herbert W.", "Marsh"),
+    person("Jiesi", "Guo"),
+    person("Oscar L.", "Olvera Astivia")
+  ),
+  year = "2026",
+  note = "Manuscript submitted for publication",
+  header = "To cite relESEM in publications, please cite the paper:",
+  textVersion = paste(
+    "Marsh, H. W., Guo, J., & Olvera Astivia, O. L. (2026).",
+    "Resolving the reliability paradox: Separating score reliability,",
+    "construct representation, and factor recoverability.",
+    "Manuscript submitted for publication."
+  )
+)
+
+bibentry(
+  bibtype = "Manual",
+  key = "relESEM",
+  title = paste("relESEM: Score reliability, construct representation, and",
+                "factor recoverability for CFA and ESEM"),
+  author = c(
+    person("Jiesi", "Guo"),
+    person("Herbert W.", "Marsh"),
+    person("Oscar L.", "Olvera Astivia")
+  ),
+  year = "2026",
+  note = sprintf("R package version %s", meta$Version),
+  url = "https://github.com/JiesiGuo/relESEM",
+  header = "If you also want to cite the software:",
+  textVersion = sprintf(paste(
+    "Guo, J., Marsh, H. W., & Olvera Astivia, O. L. (2026).",
+    "relESEM: Score reliability, construct representation, and factor",
+    "recoverability for CFA and ESEM (R package version %s).",
+    "https://github.com/JiesiGuo/relESEM"
+  ), meta$Version)
+)

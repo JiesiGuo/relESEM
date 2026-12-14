@@ -1,34 +1,44 @@
 Package: relESEM
 Type: Package
-Title: Reliability and Replicability Indices for CFA and ESEM Models
+Title: Score Reliability, Construct Representation, and Factor Recoverability for CFA and ESEM
 Version: 1.0.0
-Date: 2025-01-09
-Authors@R: person("Your", "Name", email = "your.email@example.com", 
-                  role = c("aut", "cre"))
-Description: Calculate comprehensive reliability and replicability indices for 
-    Confirmatory Factor Analysis (CFA) and Exploratory Structural Equation 
-    Modeling (ESEM) with target rotation. The package provides functions to 
-    compute Cronbach's Alpha, McDonald's Omega, Factor Determinacy, and 
-    Hancock's H indices, along with model fit statistics. Supports both 
-    traditional CFA models and ESEM models with target rotation, allowing 
-    for cross-loadings and more flexible factor structures.
+Date: 2026-12-14
+Authors@R: c(
+    person("Jiesi", "Guo", email = "jiesi.guo@acu.edu.au",
+           role = c("aut", "cre"),
+           comment = c(ORCID = "0000-0003-2102-803X")),
+    person("Herbert W.", "Marsh", role = "aut",
+           comment = c(ORCID = "0000-0002-1078-9717")),
+    person("Oscar L.", "Olvera Astivia", role = "aut",
+           comment = c(ORCID = "0000-0002-5744-2403")))
+Description: Companion to Marsh, Guo, and Olvera Astivia (2026), "Resolving
+    the Reliability Paradox: Separating Score Reliability, Construct
+    Representation, and Factor Recoverability". For an explicitly specified
+    observed score, computes model-based common-factor reliability, the
+    pattern-based direct focal variance ratio, the structure-based squared
+    score-factor association, an optional derived target-restricted focal
+    comparison, and regression factor determinacy, from parameter matrices
+    or from fitted 'lavaan' models. Convenience functions fit
+    independent-clusters confirmatory factor analysis (CFA) and target-rotated
+    exploratory structural equation models (ESEM) and compare the same
+    scores under both, and further functions reproduce the known-population
+    demonstrations, tables, and figure of the paper.
 License: GPL (>= 3)
 Encoding: UTF-8
-LazyData: true
 Depends: 
     R (>= 3.5.0)
 Imports:
-    lavaan (>= 0.6-5),
+    graphics,
+    lavaan (>= 0.6-17),
     stats,
     utils
 Suggests:
-    MASS,
-    testthat (>= 3.0.0),
     knitr,
     rmarkdown,
-    tidyverse,
-    ggplot2
+    testthat (>= 3.0.0)
+Config/testthat/edition: 3
+Roxygen: list(markdown = TRUE)
 RoxygenNote: 7.3.2
 VignetteBuilder: knitr
-URL: https://github.com/yourusername/relESEM
-BugReports: https://github.com/yourusername/relESEM/issues
+URL: https://github.com/JiesiGuo/relESEM
+BugReports: https://github.com/JiesiGuo/relESEM/issues

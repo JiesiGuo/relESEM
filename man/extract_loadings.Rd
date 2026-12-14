@@ -2,21 +2,41 @@
 % Please edit documentation in R/extract_loadings.R
 \name{extract_loadings}
 \alias{extract_loadings}
-\title{Extract Loadings Matrix with Significance}
+\title{Extract a formatted loading matrix}
 \usage{
 extract_loadings(results, cutoff = 0.1, digits = 3)
 }
 \arguments{
-\item{results}{Results object from cfa_reliability or esem_reliability}
+\item{results}{Results object from \code{\link[=cfa_reliability]{cfa_reliability()}} or
+\code{\link[=esem_reliability]{esem_reliability()}}.}
 
-\item{cutoff}{Minimum absolute loading value to display (default = 0.1)}
+\item{cutoff}{Minimum absolute loading to display (default 0.1). Use 0 to
+show everything.}
 
-\item{digits}{Number of decimal places (default = 3)}
+\item{digits}{Number of decimal places (default 3).}
 }
 \value{
-A formatted loadings matrix
+A character matrix.
 }
 \description{
-Extract and format the loadings matrix from CFA or ESEM results
-with significance indicators
+Returns the loading matrix of a \code{\link[=cfa_reliability]{cfa_reliability()}} or
+\code{\link[=esem_reliability]{esem_reliability()}} result, rounded, with loadings smaller in absolute
+value than \code{cutoff} blanked out for readability. The uniquenesses are
+appended as a last column.
+
+The cut-off is a display choice only. Small cross-loadings still enter
+every score-level quantity, and their combined contribution to a score can
+be substantial.
+}
+\examples{
+library(lavaan)
+HS <- HolzingerSwineford1939[, paste0("x", 1:9)]
+factors <- list(
+  Visual  = c("x1", "x2", "x3"),
+  Textual = c("x4", "x5", "x6"),
+  Speed   = c("x7", "x8", "x9")
+)
+esem_results <- esem_reliability(HS, factors)
+noquote(extract_loadings(esem_results, cutoff = 0.1))
+
 }
