@@ -2,23 +2,43 @@
 % Please edit documentation in R/create_reliability_table.R
 \name{create_reliability_table}
 \alias{create_reliability_table}
-\title{Create Summary Table of Reliability Indices}
+\title{Stack the score-level results of several models}
 \usage{
-create_reliability_table(..., model_names = NULL)
+create_reliability_table(..., model_names = NULL, digits = NULL)
 }
 \arguments{
-\item{...}{Any number of results objects from cfa_reliability or esem_reliability}
+\item{...}{Results objects from \code{\link[=cfa_reliability]{cfa_reliability()}} or
+\code{\link[=esem_reliability]{esem_reliability()}}.}
 
-\item{model_names}{Optional character vector of model names}
+\item{model_names}{Optional character vector of model names.}
+
+\item{digits}{Number of decimal places, or \code{NULL} (default) for no
+rounding.}
 }
 \value{
-A data frame with all reliability indices
+A data frame with the columns \code{Model}, \code{Factor}, \code{alpha},
+\code{rho_CF}, \code{D_F}, \code{R_SF2}, \code{T_F}, \code{FD}, and \code{FD2}.
 }
 \description{
-Create a publication-ready summary table of reliability indices
+Combines the \code{reliability} tables of any number of \code{\link[=cfa_reliability]{cfa_reliability()}} and
+\code{\link[=esem_reliability]{esem_reliability()}} results into one long table with a common set of
+columns, for reporting or export.
+
+The rows are not interchangeable across models that define different
+factors. \code{rho_CF} refers to the same fixed score in every model; \code{D_F},
+\code{R_SF2}, \code{T_F}, and \code{FD} refer to each model's own factors.
 }
 \examples{
-# table <- create_reliability_table(cfa_results, esem_results,
-#                                   model_names = c("CFA", "ESEM"))
+library(lavaan)
+HS <- HolzingerSwineford1939[, paste0("x", 1:9)]
+factors <- list(
+  Visual  = c("x1", "x2", "x3"),
+  Textual = c("x4", "x5", "x6"),
+  Speed   = c("x7", "x8", "x9")
+)
+cfa_results <- cfa_reliability(HS, factors)
+esem_results <- esem_reliability(HS, factors)
+create_reliability_table(cfa_results, esem_results,
+                         model_names = c("CFA", "ESEM"), digits = 3)
 
 }

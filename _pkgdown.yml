@@ -1,0 +1,74 @@
+url: https://jiesiguo.github.io/relESEM/
+
+template:
+  bootstrap: 5
+
+home:
+  title: "relESEM: score reliability, construct representation, and factor recoverability"
+  links:
+  - text: Getting started guide
+    href: articles/relESEM.html
+
+navbar:
+  structure:
+    left: [intro, example, reference, news]
+    right: [search, github]
+  components:
+    intro:
+      text: Getting started
+      href: articles/relESEM.html
+    example:
+      text: Worked example
+      href: articles/empirical-illustration.html
+
+articles:
+- title: Start here
+  desc: From your own data to a write-up.
+  contents:
+  - relESEM
+- title: Worked example
+  desc: The Holzinger-Swineford CFA-ESEM illustration from the paper, step by step.
+  contents:
+  - empirical-illustration
+
+reference:
+- title: Analyse your data
+  desc: >
+    Define your scores, then fit the models with the package or bring a
+    fitted lavaan model.
+  contents:
+  - cfa_reliability
+  - esem_reliability
+  - compare_models
+  - score_reliability
+- title: Work from parameter matrices
+  desc: >
+    For population models, or estimates from Mplus and other software.
+    These are the reference functions of the paper's Supplement.
+  contents:
+  - score_quantities
+  - alpha_from_cov
+  - omega_cfa
+  - pratt_allocation
+  - check_quantities
+- title: Tables and export
+  contents:
+  - create_reliability_table
+  - extract_loadings
+  - export_results
+- title: Reproduce the paper
+  desc: Tables 2, 3, 4, S3, S3A, S6, S7 and Figure 1.
+  contents:
+  - worked_example
+  - population_results
+  - plot_population_results
+  - empirical_illustration
+  - alpha_omega_reversal
+  - omega_collapse
+- title: Known populations and target rotation
+  contents:
+  - build_population
+  - target_rotate
+- title: Print methods
+  contents:
+  - starts_with("print")
