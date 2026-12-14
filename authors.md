@@ -16,6 +16,18 @@
 Source:
 [`inst/CITATION`](https://github.com/JiesiGuo/relESEM/blob/main/inst/CITATION)
 
+Guo, J., Marsh, H. W., & Olvera Astivia, O. L. (2026). relESEM: Score
+reliability, construct representation, and factor recoverability for CFA
+and ESEM (R package version 1.0.0). https://github.com/JiesiGuo/relESEM
+
+    @Manual{relESEM,
+      title = {relESEM: Score reliability, construct representation, and factor recoverability for CFA and ESEM},
+      author = {Jiesi Guo and Herbert W. Marsh and Oscar L. {Olvera Astivia}},
+      year = {2026},
+      note = {R package version 1.0.0},
+      url = {https://github.com/JiesiGuo/relESEM},
+    }
+
 Marsh, H. W., Guo, J., & Olvera Astivia, O. L. (2026). Resolving the
 reliability paradox: Separating score reliability, construct
 representation, and factor recoverability. Structural Equation Modeling:
@@ -28,16 +40,4 @@ publication.
       journal = {Structural Equation Modeling: A Multidisciplinary Journal},
       year = {2026},
       note = {Manuscript conditionally accepted for publication},
-    }
-
-Guo, J., Marsh, H. W., & Olvera Astivia, O. L. (2026). relESEM: Score
-reliability, construct representation, and factor recoverability for CFA
-and ESEM (R package version 1.0.0). https://github.com/JiesiGuo/relESEM
-
-    @Manual{relESEM,
-      title = {relESEM: Score reliability, construct representation, and factor recoverability for CFA and ESEM},
-      author = {Jiesi Guo and Herbert W. Marsh and Oscar L. {Olvera Astivia}},
-      year = {2026},
-      note = {R package version 1.0.0},
-      url = {https://github.com/JiesiGuo/relESEM},
     }
