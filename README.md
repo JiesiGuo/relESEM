@@ -5,10 +5,14 @@
 [![R](https://img.shields.io/badge/R-%3E%3D%203.5.0-blue)](https://www.r-project.org/)
 
 **New to the package? Start with the
-[Getting started guide](vignettes/relESEM.Rmd)** (`vignette("relESEM")` after
-installation). It takes you from your own data to a Results paragraph: how to
-define the score, fit the model, choose which quantity to report, interpret
-it, and avoid the common mistakes.
+[Getting started guide](https://jiesiguo.github.io/relESEM/articles/relESEM.html)**
+(or `vignette("relESEM")` after installation). It takes you from your own
+data to a Results paragraph: how to define the score, fit the model, choose
+which quantity to report, interpret it, and avoid the common mistakes. The
+[package website](https://jiesiguo.github.io/relESEM/) also has the
+[worked example](https://jiesiguo.github.io/relESEM/articles/empirical-illustration.html)
+from the paper and the
+[function reference](https://jiesiguo.github.io/relESEM/reference/index.html).
 
 `relESEM` is the companion R package to
 
@@ -311,6 +315,7 @@ updated with the journal, volume, and DOI when it is published.
 
 ## Getting help
 
+* Website: <https://jiesiguo.github.io/relESEM/>
 * Documentation: `?relESEM`, `?esem_reliability`, `?score_reliability`,
   `?score_quantities`
 * Bugs and feature requests: [GitHub issues](https://github.com/JiesiGuo/relESEM/issues)

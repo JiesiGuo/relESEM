@@ -40,5 +40,5 @@ Config/testthat/edition: 3
 Roxygen: list(markdown = TRUE)
 RoxygenNote: 7.3.2
 VignetteBuilder: knitr
-URL: https://github.com/JiesiGuo/relESEM
+URL: https://jiesiguo.github.io/relESEM/, https://github.com/JiesiGuo/relESEM
 BugReports: https://github.com/JiesiGuo/relESEM/issues

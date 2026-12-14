@@ -79,4 +79,5 @@ defined in the paper:
   guide to which quantity to report and common mistakes; and a walk-through
   of the paper's Holzinger-Swineford illustration
   (`vignette("empirical-illustration")`).
+* A package website built with pkgdown, <https://jiesiguo.github.io/relESEM/>.
 * A test suite and `citation("relESEM")`.
