@@ -365,7 +365,8 @@ with their proper names.
 > score we report model-based common-factor reliability, ρ~CF~(S), and the
 > structure-based squared score-factor association, R^2^~SF~, together with
 > the pattern-based direct focal variance ratio, D~F~, and regression factor
-> determinacy, FD (Marsh et al., 2026), computed with the relESEM package.
+> determinacy, FD (Marsh et al., 2026), computed with the relESEM package
+> (Guo et al., 2026).
 
 **Results.** The paragraph below is filled in from the objects created
 above, so the numbers match the output.
@@ -450,4 +451,20 @@ above 1.
   reproduce the paper's demonstrations of how far the quantities can
   diverge.
 
-Please cite the paper when you use the package: see `citation("relESEM")`.
+## How to cite
+
+To cite the relESEM package:
+
+> Guo, J., Marsh, H. W., & Olvera Astivia, O. L. (2026). *relESEM: Score
+> reliability, construct representation, and factor recoverability for CFA and
+> ESEM* (R package version `r utils::packageVersion("relESEM")`).
+> <https://github.com/JiesiGuo/relESEM>
+
+Please also cite the paper that describes the methods:
+
+> Marsh, H. W., Guo, J., & Olvera Astivia, O. L. (2026). Resolving the
+> reliability paradox: Separating score reliability, construct representation,
+> and factor recoverability. *Structural Equation Modeling: A Multidisciplinary
+> Journal*. Manuscript conditionally accepted for publication.
+
+`citation("relESEM")` prints both references.

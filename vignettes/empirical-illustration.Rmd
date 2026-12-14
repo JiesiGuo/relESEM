@@ -287,11 +287,18 @@ And what not to do:
 
 ## How to cite
 
-```{r cite, eval = FALSE}
-citation("relESEM")
-```
+To cite the relESEM package:
 
-Marsh, H. W., Guo, J., & Olvera Astivia, O. L. (2026). Resolving the
-reliability paradox: Separating score reliability, construct representation,
-and factor recoverability. *Structural Equation Modeling: A Multidisciplinary
-Journal*. Manuscript conditionally accepted for publication.
+> Guo, J., Marsh, H. W., & Olvera Astivia, O. L. (2026). *relESEM: Score
+> reliability, construct representation, and factor recoverability for CFA and
+> ESEM* (R package version `r utils::packageVersion("relESEM")`).
+> <https://github.com/JiesiGuo/relESEM>
+
+Please also cite the paper that describes the methods:
+
+> Marsh, H. W., Guo, J., & Olvera Astivia, O. L. (2026). Resolving the
+> reliability paradox: Separating score reliability, construct representation,
+> and factor recoverability. *Structural Equation Modeling: A Multidisciplinary
+> Journal*. Manuscript conditionally accepted for publication.
+
+`citation("relESEM")` prints both references.
