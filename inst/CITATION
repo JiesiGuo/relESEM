@@ -1,5 +1,5 @@
 bibentry(
-  bibtype = "Unpublished",
+  bibtype = "Article",
   key = "MarshGuoOlveraAstivia2026",
   title = paste("Resolving the reliability paradox: Separating score",
                 "reliability, construct representation, and factor",
@@ -9,14 +9,16 @@ bibentry(
     person("Jiesi", "Guo"),
     person("Oscar L.", "Olvera Astivia")
   ),
+  journal = "Structural Equation Modeling: A Multidisciplinary Journal",
   year = "2026",
-  note = "Manuscript submitted for publication",
+  note = "Manuscript conditionally accepted for publication",
   header = "To cite relESEM in publications, please cite the paper:",
   textVersion = paste(
     "Marsh, H. W., Guo, J., & Olvera Astivia, O. L. (2026).",
     "Resolving the reliability paradox: Separating score reliability,",
     "construct representation, and factor recoverability.",
-    "Manuscript submitted for publication."
+    "Structural Equation Modeling: A Multidisciplinary Journal.",
+    "Manuscript conditionally accepted for publication."
   )
 )
 

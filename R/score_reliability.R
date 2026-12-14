@@ -62,9 +62,10 @@
 #'   `total_variance`, and `uniqueness_variance`. Values are not rounded.
 #'
 #' @references
-#' Marsh, H. W., Guo, J., & Olvera Astivia, O. L. (2026). *Resolving the
+#' Marsh, H. W., Guo, J., & Olvera Astivia, O. L. (2026). Resolving the
 #' reliability paradox: Separating score reliability, construct
-#' representation, and factor recoverability*. Manuscript submitted for
+#' representation, and factor recoverability. *Structural Equation Modeling: A
+#' Multidisciplinary Journal*. Manuscript conditionally accepted for
 #' publication.
 #'
 #' @seealso [score_quantities()] for the matrix-level function.
