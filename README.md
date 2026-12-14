@@ -4,6 +4,12 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE.md)
 [![R](https://img.shields.io/badge/R-%3E%3D%203.5.0-blue)](https://www.r-project.org/)
 
+**New to the package? Start with the
+[Getting started guide](vignettes/relESEM.Rmd)** (`vignette("relESEM")` after
+installation). It takes you from your own data to a Results paragraph: how to
+define the score, fit the model, choose which quantity to report, interpret
+it, and avoid the common mistakes.
+
 `relESEM` is the companion R package to
 
 > Marsh, H. W., Guo, J., & Olvera Astivia, O. L. (2026). *Resolving the
@@ -32,8 +38,10 @@ comparators.
 # install.packages("remotes")
 remotes::install_github("JiesiGuo/relESEM")
 
-# with the vignette
+# with the vignettes (recommended)
 remotes::install_github("JiesiGuo/relESEM", build_vignettes = TRUE)
+vignette("relESEM")                   # Getting started: your own data
+vignette("empirical-illustration")    # the paper's worked example
 ```
 
 Requires R (>= 3.5) and [lavaan](https://lavaan.ugent.be) (>= 0.6-17).

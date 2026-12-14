@@ -74,5 +74,9 @@ defined in the paper:
 
 ## Documentation
 
-* New README, a vignette that walks through the Holzinger-Swineford
-  illustration, a test suite, and `citation("relESEM")`.
+* New README and two vignettes: "Getting started" (`vignette("relESEM")`),
+  which takes applied researchers from their own data to a write-up, with a
+  guide to which quantity to report and common mistakes; and a walk-through
+  of the paper's Holzinger-Swineford illustration
+  (`vignette("empirical-illustration")`).
+* A test suite and `citation("relESEM")`.
