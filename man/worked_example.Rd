@@ -44,8 +44,9 @@ round(ex$pratt, 3)        # .717, .126
 
 }
 \references{
-Marsh, H. W., Guo, J., & Olvera Astivia, O. L. (2026). \emph{Resolving the
+Marsh, H. W., Guo, J., & Olvera Astivia, O. L. (2026). Resolving the
 reliability paradox: Separating score reliability, construct
-representation, and factor recoverability}. Manuscript submitted for
+representation, and factor recoverability. \emph{Structural Equation Modeling: A
+Multidisciplinary Journal}. Manuscript conditionally accepted for
 publication.
 }

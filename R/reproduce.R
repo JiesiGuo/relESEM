@@ -21,9 +21,10 @@
 #'     (Supplemental Section S4.2); they sum to `rho_CF`.}
 #'
 #' @references
-#' Marsh, H. W., Guo, J., & Olvera Astivia, O. L. (2026). *Resolving the
+#' Marsh, H. W., Guo, J., & Olvera Astivia, O. L. (2026). Resolving the
 #' reliability paradox: Separating score reliability, construct
-#' representation, and factor recoverability*. Manuscript submitted for
+#' representation, and factor recoverability. *Structural Equation Modeling: A
+#' Multidisciplinary Journal*. Manuscript conditionally accepted for
 #' publication.
 #'
 #' @examples
@@ -111,9 +112,10 @@ worked_example <- function(target_loading = .70, cross_loading = .20,
 #'   `covariance_discrepancy`. Values are not rounded.
 #'
 #' @references
-#' Marsh, H. W., Guo, J., & Olvera Astivia, O. L. (2026). *Resolving the
+#' Marsh, H. W., Guo, J., & Olvera Astivia, O. L. (2026). Resolving the
 #' reliability paradox: Separating score reliability, construct
-#' representation, and factor recoverability*. Manuscript submitted for
+#' representation, and factor recoverability. *Structural Equation Modeling: A
+#' Multidisciplinary Journal*. Manuscript conditionally accepted for
 #' publication.
 #'
 #' @seealso [plot_population_results()] for Figure 1.
@@ -331,9 +333,10 @@ plot_population_results <- function(results = NULL, ...) {
 #'   and the range of CFA omega across converged starts.
 #'
 #' @references
-#' Marsh, H. W., Guo, J., & Olvera Astivia, O. L. (2026). *Resolving the
+#' Marsh, H. W., Guo, J., & Olvera Astivia, O. L. (2026). Resolving the
 #' reliability paradox: Separating score reliability, construct
-#' representation, and factor recoverability*. Manuscript submitted for
+#' representation, and factor recoverability. *Structural Equation Modeling: A
+#' Multidisciplinary Journal*. Manuscript conditionally accepted for
 #' publication.
 #'
 #' @examples
@@ -443,9 +446,10 @@ alpha_omega_reversal <- function(multistart = FALSE, n_start = 100L,
 #'   `Value`.
 #'
 #' @references
-#' Marsh, H. W., Guo, J., & Olvera Astivia, O. L. (2026). *Resolving the
+#' Marsh, H. W., Guo, J., & Olvera Astivia, O. L. (2026). Resolving the
 #' reliability paradox: Separating score reliability, construct
-#' representation, and factor recoverability*. Manuscript submitted for
+#' representation, and factor recoverability. *Structural Equation Modeling: A
+#' Multidisciplinary Journal*. Manuscript conditionally accepted for
 #' publication.
 #'
 #' @examples
@@ -534,9 +538,10 @@ omega_collapse <- function() {
 #'   Table 4).
 #'
 #' @references
-#' Marsh, H. W., Guo, J., & Olvera Astivia, O. L. (2026). *Resolving the
+#' Marsh, H. W., Guo, J., & Olvera Astivia, O. L. (2026). Resolving the
 #' reliability paradox: Separating score reliability, construct
-#' representation, and factor recoverability*. Manuscript submitted for
+#' representation, and factor recoverability. *Structural Equation Modeling: A
+#' Multidisciplinary Journal*. Manuscript conditionally accepted for
 #' publication.
 #'
 #' @examples

@@ -16,9 +16,11 @@ from the paper and the
 
 `relESEM` is the companion R package to
 
-> Marsh, H. W., Guo, J., & Olvera Astivia, O. L. (2026). *Resolving the
+> Marsh, H. W., Guo, J., & Olvera Astivia, O. L. (2026). Resolving the
 > reliability paradox: Separating score reliability, construct representation,
-> and factor recoverability*. Manuscript submitted for publication.
+> and factor recoverability. *Structural Equation Modeling: A
+> Multidisciplinary Journal*. Manuscript conditionally accepted for
+> publication.
 
 A better-fitting multidimensional model (for example ESEM instead of CFA) can
 produce a smaller number labelled "reliability". Usually the score did not get
@@ -277,17 +279,20 @@ be reproducible to the last digit.
 
 If you use the package, please cite the paper:
 
-> Marsh, H. W., Guo, J., & Olvera Astivia, O. L. (2026). *Resolving the
+> Marsh, H. W., Guo, J., & Olvera Astivia, O. L. (2026). Resolving the
 > reliability paradox: Separating score reliability, construct representation,
-> and factor recoverability*. Manuscript submitted for publication.
+> and factor recoverability. *Structural Equation Modeling: A
+> Multidisciplinary Journal*. Manuscript conditionally accepted for
+> publication.
 
 ```bibtex
-@unpublished{MarshGuoOlveraAstivia2026,
-  author = {Marsh, Herbert W. and Guo, Jiesi and Olvera Astivia, Oscar L.},
-  title  = {Resolving the reliability paradox: {S}eparating score reliability,
-            construct representation, and factor recoverability},
-  year   = {2026},
-  note   = {Manuscript submitted for publication}
+@article{MarshGuoOlveraAstivia2026,
+  author  = {Marsh, Herbert W. and Guo, Jiesi and Olvera Astivia, Oscar L.},
+  title   = {Resolving the reliability paradox: {S}eparating score reliability,
+             construct representation, and factor recoverability},
+  journal = {Structural Equation Modeling: A Multidisciplinary Journal},
+  year    = {2026},
+  note    = {Manuscript conditionally accepted for publication}
 }
 ```
 
@@ -309,7 +314,7 @@ To cite the software itself as well:
 ```
 
 `citation("relESEM")` prints both references. The paper's citation will be
-updated with the journal, volume, and DOI when it is published.
+updated with the volume, pages, and DOI when it is published.
 
 ## Getting help
 
