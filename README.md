@@ -1,5 +1,6 @@
 # relESEM: score reliability, construct representation, and factor recoverability for CFA and ESEM
 
+[![R-CMD-check](https://github.com/JiesiGuo/relESEM/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/JiesiGuo/relESEM/actions/workflows/R-CMD-check.yaml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE.md)
 [![R](https://img.shields.io/badge/R-%3E%3D%203.5.0-blue)](https://www.r-project.org/)
 
