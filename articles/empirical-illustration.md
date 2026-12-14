@@ -2,10 +2,11 @@
 
 This vignette works through the empirical illustration in
 
-> Marsh, H. W., Guo, J., & Olvera Astivia, O. L. (2026). *Resolving the
+> Marsh, H. W., Guo, J., & Olvera Astivia, O. L. (2026). Resolving the
 > reliability paradox: Separating score reliability, construct
-> representation, and factor recoverability*. Manuscript submitted for
-> publication.
+> representation, and factor recoverability. *Structural Equation
+> Modeling: A Multidisciplinary Journal*. Manuscript conditionally
+> accepted for publication.
 
 It reproduces Table 4 of the paper (and Supplemental Tables S4A to S4C
 and S5) and shows how to read each number.
@@ -416,7 +417,8 @@ And what not to do:
 citation("relESEM")
 ```
 
-Marsh, H. W., Guo, J., & Olvera Astivia, O. L. (2026). *Resolving the
+Marsh, H. W., Guo, J., & Olvera Astivia, O. L. (2026). Resolving the
 reliability paradox: Separating score reliability, construct
-representation, and factor recoverability*. Manuscript submitted for
-publication.
+representation, and factor recoverability. *Structural Equation
+Modeling: A Multidisciplinary Journal*. Manuscript conditionally
+accepted for publication.

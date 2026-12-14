@@ -18,14 +18,16 @@ Source:
 
 Marsh, H. W., Guo, J., & Olvera Astivia, O. L. (2026). Resolving the
 reliability paradox: Separating score reliability, construct
-representation, and factor recoverability. Manuscript submitted for
+representation, and factor recoverability. Structural Equation Modeling:
+A Multidisciplinary Journal. Manuscript conditionally accepted for
 publication.
 
-    @Unpublished{MarshGuoOlveraAstivia2026,
+    @Article{MarshGuoOlveraAstivia2026,
       title = {Resolving the reliability paradox: Separating score reliability, construct representation, and factor recoverability},
       author = {Herbert W. Marsh and Jiesi Guo and Oscar L. {Olvera Astivia}},
+      journal = {Structural Equation Modeling: A Multidisciplinary Journal},
       year = {2026},
-      note = {Manuscript submitted for publication},
+      note = {Manuscript conditionally accepted for publication},
     }
 
 Guo, J., Marsh, H. W., & Olvera Astivia, O. L. (2026). relESEM: Score

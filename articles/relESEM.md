@@ -8,10 +8,11 @@ is assumed.
 
 The framework is from
 
-> Marsh, H. W., Guo, J., & Olvera Astivia, O. L. (2026). *Resolving the
+> Marsh, H. W., Guo, J., & Olvera Astivia, O. L. (2026). Resolving the
 > reliability paradox: Separating score reliability, construct
-> representation, and factor recoverability*. Manuscript submitted for
-> publication.
+> representation, and factor recoverability. *Structural Equation
+> Modeling: A Multidisciplinary Journal*. Manuscript conditionally
+> accepted for publication.
 
 ## The idea in one minute
 
