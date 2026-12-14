@@ -277,7 +277,24 @@ be reproducible to the last digit.
 
 ## How to cite
 
-If you use the package, please cite the paper:
+To cite the relESEM package:
+
+> Guo, J., Marsh, H. W., & Olvera Astivia, O. L. (2026). *relESEM: Score
+> reliability, construct representation, and factor recoverability for CFA and
+> ESEM* (R package version 1.0.0). https://github.com/JiesiGuo/relESEM
+
+```bibtex
+@manual{relESEM,
+  author = {Guo, Jiesi and Marsh, Herbert W. and Olvera Astivia, Oscar L.},
+  title  = {{relESEM}: Score reliability, construct representation, and factor
+            recoverability for {CFA} and {ESEM}},
+  year   = {2026},
+  note   = {R package version 1.0.0},
+  url    = {https://github.com/JiesiGuo/relESEM}
+}
+```
+
+Please also cite the paper that describes the methods:
 
 > Marsh, H. W., Guo, J., & Olvera Astivia, O. L. (2026). Resolving the
 > reliability paradox: Separating score reliability, construct representation,
@@ -293,23 +310,6 @@ If you use the package, please cite the paper:
   journal = {Structural Equation Modeling: A Multidisciplinary Journal},
   year    = {2026},
   note    = {Manuscript conditionally accepted for publication}
-}
-```
-
-To cite the software itself as well:
-
-> Guo, J., Marsh, H. W., & Olvera Astivia, O. L. (2026). *relESEM: Score
-> reliability, construct representation, and factor recoverability for CFA and
-> ESEM* (R package version 1.0.0). https://github.com/JiesiGuo/relESEM
-
-```bibtex
-@manual{relESEM,
-  author = {Guo, Jiesi and Marsh, Herbert W. and Olvera Astivia, Oscar L.},
-  title  = {{relESEM}: Score reliability, construct representation, and factor
-            recoverability for {CFA} and {ESEM}},
-  year   = {2026},
-  note   = {R package version 1.0.0},
-  url    = {https://github.com/JiesiGuo/relESEM}
 }
 ```
 

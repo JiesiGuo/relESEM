@@ -11,7 +11,7 @@ home:
 
 navbar:
   structure:
-    left: [intro, example, reference, news]
+    left: [intro, example, reference, cite, news]
     right: [search, github]
   components:
     intro:
@@ -20,6 +20,9 @@ navbar:
     example:
       text: Worked example
       href: articles/empirical-illustration.html
+    cite:
+      text: How to cite
+      href: authors.html#citation
 
 articles:
 - title: Start here
