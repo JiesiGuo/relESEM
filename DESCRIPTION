@@ -23,7 +23,7 @@ Description: Companion to Marsh, Guo, and Olvera Astivia (2026), "Resolving
     exploratory structural equation models (ESEM) and compare the same
     scores under both, and further functions reproduce the known-population
     demonstrations, tables, and figure of the paper.
-License: GPL (>= 3)
+License: MIT + file LICENSE
 Encoding: UTF-8
 Depends: 
     R (>= 3.5.0)

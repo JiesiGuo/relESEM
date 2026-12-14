@@ -1,6 +1,6 @@
 # relESEM: score reliability, construct representation, and factor recoverability for CFA and ESEM
 
-[![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](https://www.gnu.org/licenses/gpl-3.0)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE.md)
 [![R](https://img.shields.io/badge/R-%3E%3D%203.5.0-blue)](https://www.r-project.org/)
 
 `relESEM` is the companion R package to
@@ -280,9 +280,25 @@ If you use the package, please cite the paper:
 }
 ```
 
-`citation("relESEM")` prints the same reference, and a reference for the
-software itself. The citation will be updated with the journal, volume, and
-DOI when the paper is published.
+To cite the software itself as well:
+
+> Guo, J., Marsh, H. W., & Olvera Astivia, O. L. (2026). *relESEM: Score
+> reliability, construct representation, and factor recoverability for CFA and
+> ESEM* (R package version 1.0.0). https://github.com/JiesiGuo/relESEM
+
+```bibtex
+@manual{relESEM,
+  author = {Guo, Jiesi and Marsh, Herbert W. and Olvera Astivia, Oscar L.},
+  title  = {{relESEM}: Score reliability, construct representation, and factor
+            recoverability for {CFA} and {ESEM}},
+  year   = {2026},
+  note   = {R package version 1.0.0},
+  url    = {https://github.com/JiesiGuo/relESEM}
+}
+```
+
+`citation("relESEM")` prints both references. The paper's citation will be
+updated with the journal, volume, and DOI when it is published.
 
 ## Getting help
 
@@ -292,7 +308,7 @@ DOI when the paper is published.
 
 ## License
 
-GPL (>= 3), as declared in `DESCRIPTION`.
+MIT. See [LICENSE.md](LICENSE.md).
 
 ## Acknowledgments
 
