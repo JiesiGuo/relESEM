@@ -261,10 +261,6 @@ The step-by-step walk-through of the empirical example is in the vignette:
 vignette("empirical-illustration", package = "relESEM")
 ```
 
-A few entries of Table 4 computed by the package differ from the published
-table by .001, because the published values were calculated from parameter
-matrices rounded to three decimals and the package uses unrounded estimates.
-
 ## Notes on target rotation
 
 `esem_reliability()` uses a partially specified target: loadings on

@@ -125,11 +125,6 @@ knitr::kable(
 )
 ```
 
-A few entries differ from the published table by .001 (for example `D_F` for
-Textual is .878 here and .879 in the paper). The published values were
-calculated from parameter matrices rounded to three decimals; the package uses
-the unrounded estimates.
-
 ## Step 5. Read the results
 
 **Fit.** ESEM fits clearly better (CFI .988 vs. .931; RMSEA .055 vs. .092;

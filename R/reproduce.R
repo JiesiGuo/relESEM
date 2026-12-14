@@ -525,12 +525,6 @@ omega_collapse <- function() {
 #'
 #' The package vignette walks through the same analysis step by step.
 #'
-#' @details
-#' The values in Table 4 of the manuscript were calculated from parameter
-#' matrices rounded to three decimals. This function uses the unrounded
-#' lavaan estimates, so a few entries differ from the published table by
-#' .001.
-#'
 #' @return A list with the elements `cfa` (from [cfa_reliability()]), `esem`
 #'   (from [esem_reliability()]), and `comparison` (from [compare_models()];
 #'   Table 4).

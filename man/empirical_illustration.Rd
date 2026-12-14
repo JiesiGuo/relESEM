@@ -21,12 +21,6 @@ the three standardized designated indicators.
 
 The package vignette walks through the same analysis step by step.
 }
-\details{
-The values in Table 4 of the manuscript were calculated from parameter
-matrices rounded to three decimals. This function uses the unrounded
-lavaan estimates, so a few entries differ from the published table by
-.001.
-}
 \examples{
 ill <- empirical_illustration()
 ill$comparison

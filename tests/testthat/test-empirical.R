@@ -11,9 +11,8 @@ factors <- list(
 cfa_res <- cfa_reliability(HS, factors)
 esem_res <- esem_reliability(HS, factors)
 
-# The manuscript computed Table 4 and the uniquenesses in Tables S4B/S4C from
-# parameter matrices rounded to three decimals; the package uses unrounded
-# estimates. Entries can therefore differ by one unit in the third decimal.
+# Published values are given to three decimals: allow a difference of one
+# unit in the third decimal.
 ms_tol <- .0011
 
 # largest absolute difference from the published values
